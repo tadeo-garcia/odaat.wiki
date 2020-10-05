@@ -17,7 +17,7 @@
     * Deletes a relation between two users, where the current user id is the follower_id, and the target user is the followed_id
   * _POST api/user/sponsor
     * Creates a relation between two users, where the current user id is given a sponsor_id, and the target user is the sponsee_id
-  *_ POST api/user/sponsor
+  * _POST api/user/sponsor
     * Deletes a relation between two users, where the current user id is given a sponsor_id, and the target user is the sponsee_id
 
 ## session
