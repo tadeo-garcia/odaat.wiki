@@ -12,6 +12,6 @@
 
 * [Frontend Routes](https://github.com/tadeo-garcia/odaat/wiki/Frontend-Routes)
 
-* [Schema](https://github.com/tadeo-garcia/odaat/wiki/SchemaTable)
+* [Schema Tables](https://github.com/tadeo-garcia/odaat/wiki/Schema-Tables)
 
 * [Sample State](https://github.com/tadeo-garcia/odaat/wiki/Sample-State)
