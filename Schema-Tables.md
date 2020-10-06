@@ -13,7 +13,9 @@
 | updated_at    | datetime    | not null                  |
 
 User hasMany Meetings through (UserMeetingTable)
+
 User hasMany Meetings (foreignKey host_id)
+
 
 
 ## FollowTable (Table not Class)
@@ -24,7 +26,9 @@ User hasMany Meetings (foreignKey host_id)
 | followed_id   | integer     | not null                  |
 
 follower_id hasMany user.id
+
 followed_id belongsTo user.id
+
 
 
 ## SponsorTable (Table not Class)
@@ -35,7 +39,9 @@ followed_id belongsTo user.id
 | sponsee_id    | integer     | not null                  |
 
 sponsor_id hasMany user.id
+
 sponsee_id belongsTo user.id
+
 
 
 ## Meeting (Class Model)
@@ -54,7 +60,9 @@ sponsee_id belongsTo user.id
 | updated_at    | datetime    | not null                  |
 
 Meeting belongsTo User (foreignKey host_id)
+
 Meeting hasMany Users through UserMeetingTable (foreignKey meeting_id)
+
 
 
 ## UserMeetingTable (Table not Class)
