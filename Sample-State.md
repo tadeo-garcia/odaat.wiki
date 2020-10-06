@@ -1,7 +1,7 @@
-- entities: {<br/>
-  - users: {<br/>
  ```
-  1: {
+entities: {
+  users: {
+     {
       id: 1,
       username: happytobehere,
       zipcode: 75214,
@@ -11,7 +11,7 @@
       picture: picture.jpg,
       bio: 10 years sober, love the outdoors
      },
-  2: {
+    {
       id: 2,
       username: barrie,
       zipcode: 75214,
@@ -21,7 +21,7 @@
       picture: picture.jpg,
       bio: 1 year sober, looking for a homegroup
      },
-  3: {
+    {
       id: 3,
       username: someoldperson,
       zipcode: 75214,
@@ -30,12 +30,11 @@
       sponsee: false,
       picture: picture.jpg,
       bio: 5 years sober, looking to sponsor someone
-     },
-```
-}
-  - meetings: {
-```
-  1: {
+     }
+  }
+
+  meetings: {
+     {
       id: 1,
       host_id: 1
       title: "New roots meeting in the park!",
@@ -46,7 +45,7 @@
       virtual: false,
       zoom_id: null,
      },
-  2: {
+    {
       id: 2,
       host_id: 3,
       title: "Online meeting for afterwork! Newcomers welcome!",
@@ -56,18 +55,17 @@
       time: 9 PM,
       virtual: true,
       zoom_id: 555xyz,
-     },
+     }
   
 ```
-
- 
-  - sessions {
 ```
-  1: {
+sessions {
+     {
       id: 1,
       username: happytobehere,
      },
-  2: {
+    {
       id: 2,
       barrie: Jonny
-}
+   }
+```
