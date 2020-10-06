@@ -1,3 +1,5 @@
+[Link](https://drawsql.app/app-academy-1/diagrams/odaat) to visual representation
+
 ## User (Class Model)
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
